@@ -1,0 +1,13 @@
+ipykernel
+pandas
+numpy
+scikit-learn
+xgboost
+matplotlib
+seaborn
+kmodes
+scipy
+jinja2
+notebook
+statsmodels
+shap
